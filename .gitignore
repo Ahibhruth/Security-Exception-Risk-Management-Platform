@@ -1,0 +1,17 @@
+# Python virtual environment
+venv/
+__pycache__/
+*.pyc
+
+# Node dependencies
+node_modules/
+dist/
+
+# Environment variables containing secret keys & passwords
+.env
+
+
+venv/
+node_modules/
+__pycache__/
+.env

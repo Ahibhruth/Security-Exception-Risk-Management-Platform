@@ -1,0 +1,601 @@
+exception_id,is_anomaly,anomaly_type,severity,explanation
+EXC-0111,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0420,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0566,1,EXPIRED_ACTIVE_EXCEPTION,HIGH,Exception end_date 2025-04-05 passed 375 days ago but status is still ACTIVE. Should have been revoked or renewed.
+EXC-0078,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0182,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0285,1,STALLED_REVIEW,MEDIUM,Exception has been in PENDING_REVIEW state for 72 days (>30 day threshold). Approver action required immediately.
+EXC-0011,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0470,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0079,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0350,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0056,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0119,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0110,1,HIGH_RISK_LONG_EXCEPTION,MEDIUM,High-risk exception (admin_access) active for 144 days without review for 256 days (>90 day threshold).
+EXC-0589,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0370,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0235,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0031,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0213,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0185,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0087,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0003,1,EXPIRED_ACTIVE_EXCEPTION,HIGH,Exception end_date 2025-06-17 passed 302 days ago but status is still ACTIVE. Should have been revoked or renewed.
+EXC-0588,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0536,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0597,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0369,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0540,1,EXPIRED_ACTIVE_EXCEPTION,HIGH,Exception end_date 2025-05-05 passed 345 days ago but status is still ACTIVE. Should have been revoked or renewed.
+EXC-0073,1,HIGH_RISK_LONG_EXCEPTION,MEDIUM,High-risk exception (firewall_rule_open) active for 142 days without review for 146 days (>90 day threshold).
+EXC-0136,1,CRITICAL_RISK_EXCEPTION,CRITICAL,High-sensitivity exception (data_access_exception) active for 359 days with 6 renewals. Last reviewed 152 days ago. Requires immediate re-evaluation.
+EXC-0557,1,EXPIRED_ACTIVE_EXCEPTION,HIGH,Exception end_date 2025-07-24 passed 265 days ago but status is still ACTIVE. Should have been revoked or renewed.
+EXC-0438,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0596,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0164,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0083,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0258,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0193,1,EXPIRED_ACTIVE_EXCEPTION,CRITICAL,Exception end_date 2025-09-28 passed 199 days ago but status is still ACTIVE. Should have been revoked or renewed.
+EXC-0454,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0133,1,CRITICAL_RISK_EXCEPTION,CRITICAL,High-sensitivity exception (data_access_exception) active for 368 days with 4 renewals. Last reviewed 166 days ago. Requires immediate re-evaluation.
+EXC-0516,1,EXPIRED_ACTIVE_EXCEPTION,HIGH,Exception end_date 2026-02-04 passed 70 days ago but status is still ACTIVE. Should have been revoked or renewed.
+EXC-0442,1,CRITICAL_RISK_EXCEPTION,CRITICAL,High-sensitivity exception (data_access_exception) active for 338 days with 5 renewals. Last reviewed 114 days ago. Requires immediate re-evaluation.
+EXC-0276,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0365,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0030,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0507,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0571,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0025,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0183,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0474,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0105,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0064,1,EXPIRED_ACTIVE_EXCEPTION,CRITICAL,Exception end_date 2026-02-22 passed 52 days ago but status is still ACTIVE. Should have been revoked or renewed.
+EXC-0491,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0246,1,HIGH_RISK_LONG_EXCEPTION,MEDIUM,High-risk exception (data_access_exception) active for 134 days without review for 225 days (>90 day threshold).
+EXC-0249,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0102,1,CRITICAL_RISK_EXCEPTION,CRITICAL,High-sensitivity exception (data_access_exception) active for 323 days with 5 renewals. Last reviewed 187 days ago. Requires immediate re-evaluation.
+EXC-0556,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0592,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0357,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0210,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0166,1,EXPIRED_ACTIVE_EXCEPTION,CRITICAL,Exception end_date 2025-10-02 passed 195 days ago but status is still ACTIVE. Should have been revoked or renewed.
+EXC-0138,1,HIGH_RISK_LONG_EXCEPTION,MEDIUM,High-risk exception (admin_access) active for 169 days without review for 180 days (>90 day threshold).
+EXC-0196,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0077,1,CRITICAL_RISK_EXCEPTION,CRITICAL,High-sensitivity exception (encryption_waiver) active for 351 days with 3 renewals. Last reviewed 168 days ago. Requires immediate re-evaluation.
+EXC-0177,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0330,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0537,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0549,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0071,1,STALLED_REVIEW,MEDIUM,Exception has been in PENDING_REVIEW state for 70 days (>30 day threshold). Approver action required immediately.
+EXC-0562,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0590,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0082,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0317,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0305,1,CRITICAL_RISK_EXCEPTION,CRITICAL,High-sensitivity exception (admin_access) active for 329 days with 6 renewals. Last reviewed 175 days ago. Requires immediate re-evaluation.
+EXC-0007,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0424,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0375,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0430,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0538,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0313,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0239,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0560,1,CRITICAL_RISK_EXCEPTION,CRITICAL,High-sensitivity exception (admin_access) active for 348 days with 4 renewals. Last reviewed 152 days ago. Requires immediate re-evaluation.
+EXC-0433,1,LONG_RUNNING_EXCEPTION,HIGH,Exception has been active for 349 days (>180 day threshold) with no renewal review. Should be re-evaluated or revoked.
+EXC-0287,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0427,1,CRITICAL_RISK_EXCEPTION,CRITICAL,High-sensitivity exception (data_access_exception) active for 343 days with 3 renewals. Last reviewed 190 days ago. Requires immediate re-evaluation.
+EXC-0599,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0362,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0074,1,HIGH_RISK_LONG_EXCEPTION,MEDIUM,High-risk exception (admin_access) active for 146 days without review for 327 days (>90 day threshold).
+EXC-0040,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0156,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0219,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0371,1,STALLED_REVIEW,MEDIUM,Exception has been in PENDING_REVIEW state for 71 days (>30 day threshold). Approver action required immediately.
+EXC-0211,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0236,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0547,1,STALLED_REVIEW,MEDIUM,Exception has been in PENDING_REVIEW state for 82 days (>30 day threshold). Approver action required immediately.
+EXC-0061,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0301,1,LONG_RUNNING_EXCEPTION,HIGH,Exception has been active for 341 days (>180 day threshold) with no renewal review. Should be re-evaluated or revoked.
+EXC-0260,1,HIGH_RISK_LONG_EXCEPTION,MEDIUM,High-risk exception (encryption_waiver) active for 130 days without review for 329 days (>90 day threshold).
+EXC-0281,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0229,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0012,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0413,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0084,1,HIGH_RISK_LONG_EXCEPTION,MEDIUM,High-risk exception (firewall_rule_open) active for 107 days without review for 282 days (>90 day threshold).
+EXC-0091,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0209,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0539,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0336,1,LONG_RUNNING_EXCEPTION,HIGH,Exception has been active for 329 days (>180 day threshold) with no renewal review. Should be re-evaluated or revoked.
+EXC-0080,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0435,1,HIGH_RISK_LONG_EXCEPTION,MEDIUM,High-risk exception (admin_access) active for 127 days without review for 246 days (>90 day threshold).
+EXC-0141,1,CRITICAL_RISK_EXCEPTION,CRITICAL,High-sensitivity exception (admin_access) active for 324 days with 5 renewals. Last reviewed 184 days ago. Requires immediate re-evaluation.
+EXC-0282,1,LONG_RUNNING_EXCEPTION,HIGH,Exception has been active for 376 days (>180 day threshold) with no renewal review. Should be re-evaluated or revoked.
+EXC-0269,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0415,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0200,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0465,1,EXPIRED_ACTIVE_EXCEPTION,CRITICAL,Exception end_date 2025-04-08 passed 372 days ago but status is still ACTIVE. Should have been revoked or renewed.
+EXC-0576,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0585,1,LONG_RUNNING_EXCEPTION,HIGH,Exception has been active for 320 days (>180 day threshold) with no renewal review. Should be re-evaluated or revoked.
+EXC-0372,1,HIGH_RISK_LONG_EXCEPTION,MEDIUM,High-risk exception (encryption_waiver) active for 102 days without review for 101 days (>90 day threshold).
+EXC-0400,1,CRITICAL_RISK_EXCEPTION,CRITICAL,High-sensitivity exception (admin_access) active for 369 days with 4 renewals. Last reviewed 159 days ago. Requires immediate re-evaluation.
+EXC-0341,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0149,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0495,1,HIGH_RISK_LONG_EXCEPTION,MEDIUM,High-risk exception (admin_access) active for 128 days without review for 156 days (>90 day threshold).
+EXC-0440,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0146,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0010,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0376,1,LONG_RUNNING_EXCEPTION,HIGH,Exception has been active for 347 days (>180 day threshold) with no renewal review. Should be re-evaluated or revoked.
+EXC-0524,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0189,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0132,1,CRITICAL_RISK_EXCEPTION,CRITICAL,High-sensitivity exception (encryption_waiver) active for 335 days with 5 renewals. Last reviewed 199 days ago. Requires immediate re-evaluation.
+EXC-0573,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0299,1,HIGH_RISK_LONG_EXCEPTION,MEDIUM,High-risk exception (firewall_rule_open) active for 154 days without review for 163 days (>90 day threshold).
+EXC-0587,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0447,1,CRITICAL_RISK_EXCEPTION,CRITICAL,High-sensitivity exception (data_access_exception) active for 372 days with 5 renewals. Last reviewed 151 days ago. Requires immediate re-evaluation.
+EXC-0085,1,HIGH_RISK_LONG_EXCEPTION,MEDIUM,High-risk exception (firewall_rule_open) active for 100 days without review for 135 days (>90 day threshold).
+EXC-0593,1,HIGH_RISK_LONG_EXCEPTION,MEDIUM,High-risk exception (data_access_exception) active for 99 days without review for 151 days (>90 day threshold).
+EXC-0178,1,EXPIRED_ACTIVE_EXCEPTION,CRITICAL,Exception end_date 2025-07-15 passed 274 days ago but status is still ACTIVE. Should have been revoked or renewed.
+EXC-0154,1,STALLED_REVIEW,MEDIUM,Exception has been in PENDING_REVIEW state for 74 days (>30 day threshold). Approver action required immediately.
+EXC-0453,1,LONG_RUNNING_EXCEPTION,HIGH,Exception has been active for 368 days (>180 day threshold) with no renewal review. Should be re-evaluated or revoked.
+EXC-0197,1,LONG_RUNNING_EXCEPTION,HIGH,Exception has been active for 319 days (>180 day threshold) with no renewal review. Should be re-evaluated or revoked.
+EXC-0076,1,CRITICAL_RISK_EXCEPTION,CRITICAL,High-sensitivity exception (encryption_waiver) active for 306 days with 4 renewals. Last reviewed 110 days ago. Requires immediate re-evaluation.
+EXC-0093,1,EXPIRED_ACTIVE_EXCEPTION,HIGH,Exception end_date 2026-02-25 passed 49 days ago but status is still ACTIVE. Should have been revoked or renewed.
+EXC-0297,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0069,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0016,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0205,1,LONG_RUNNING_EXCEPTION,HIGH,Exception has been active for 341 days (>180 day threshold) with no renewal review. Should be re-evaluated or revoked.
+EXC-0159,1,EXPIRED_ACTIVE_EXCEPTION,CRITICAL,Exception end_date 2026-02-25 passed 49 days ago but status is still ACTIVE. Should have been revoked or renewed.
+EXC-0089,1,LONG_RUNNING_EXCEPTION,HIGH,Exception has been active for 370 days (>180 day threshold) with no renewal review. Should be re-evaluated or revoked.
+EXC-0498,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0118,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0383,1,LONG_RUNNING_EXCEPTION,HIGH,Exception has been active for 319 days (>180 day threshold) with no renewal review. Should be re-evaluated or revoked.
+EXC-0406,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0034,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0001,1,HIGH_RISK_LONG_EXCEPTION,MEDIUM,High-risk exception (firewall_rule_open) active for 111 days without review for 144 days (>90 day threshold).
+EXC-0594,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0532,1,CRITICAL_RISK_EXCEPTION,CRITICAL,High-sensitivity exception (admin_access) active for 357 days with 5 renewals. Last reviewed 169 days ago. Requires immediate re-evaluation.
+EXC-0354,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0333,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0535,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0245,1,STALLED_REVIEW,MEDIUM,Exception has been in PENDING_REVIEW state for 73 days (>30 day threshold). Approver action required immediately.
+EXC-0023,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0441,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0117,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0090,1,LONG_RUNNING_EXCEPTION,HIGH,Exception has been active for 368 days (>180 day threshold) with no renewal review. Should be re-evaluated or revoked.
+EXC-0366,1,EXPIRED_ACTIVE_EXCEPTION,HIGH,Exception end_date 2025-07-06 passed 283 days ago but status is still ACTIVE. Should have been revoked or renewed.
+EXC-0212,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0019,1,HIGH_RISK_LONG_EXCEPTION,MEDIUM,High-risk exception (data_access_exception) active for 96 days without review for 90 days (>90 day threshold).
+EXC-0408,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0321,1,EXPIRED_ACTIVE_EXCEPTION,HIGH,Exception end_date 2025-11-29 passed 137 days ago but status is still ACTIVE. Should have been revoked or renewed.
+EXC-0145,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0290,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0275,1,EXPIRED_ACTIVE_EXCEPTION,HIGH,Exception end_date 2026-04-12 passed 3 days ago but status is still ACTIVE. Should have been revoked or renewed.
+EXC-0542,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0361,1,EXPIRED_ACTIVE_EXCEPTION,CRITICAL,Exception end_date 2025-04-19 passed 361 days ago but status is still ACTIVE. Should have been revoked or renewed.
+EXC-0251,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0288,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0529,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0401,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0168,1,LONG_RUNNING_EXCEPTION,HIGH,Exception has been active for 344 days (>180 day threshold) with no renewal review. Should be re-evaluated or revoked.
+EXC-0055,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0494,1,EXPIRED_ACTIVE_EXCEPTION,CRITICAL,Exception end_date 2025-04-22 passed 358 days ago but status is still ACTIVE. Should have been revoked or renewed.
+EXC-0047,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0094,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0265,1,EXPIRED_ACTIVE_EXCEPTION,CRITICAL,Exception end_date 2025-04-29 passed 351 days ago but status is still ACTIVE. Should have been revoked or renewed.
+EXC-0109,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0273,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0600,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0480,1,LONG_RUNNING_EXCEPTION,HIGH,Exception has been active for 340 days (>180 day threshold) with no renewal review. Should be re-evaluated or revoked.
+EXC-0437,1,CRITICAL_RISK_EXCEPTION,CRITICAL,High-sensitivity exception (admin_access) active for 353 days with 4 renewals. Last reviewed 197 days ago. Requires immediate re-evaluation.
+EXC-0384,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0381,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0463,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0395,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0266,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0481,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0518,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0070,1,LONG_RUNNING_EXCEPTION,HIGH,Exception has been active for 336 days (>180 day threshold) with no renewal review. Should be re-evaluated or revoked.
+EXC-0232,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0404,1,LONG_RUNNING_EXCEPTION,HIGH,Exception has been active for 347 days (>180 day threshold) with no renewal review. Should be re-evaluated or revoked.
+EXC-0279,1,EXPIRED_ACTIVE_EXCEPTION,CRITICAL,Exception end_date 2025-10-25 passed 172 days ago but status is still ACTIVE. Should have been revoked or renewed.
+EXC-0473,1,LONG_RUNNING_EXCEPTION,HIGH,Exception has been active for 344 days (>180 day threshold) with no renewal review. Should be re-evaluated or revoked.
+EXC-0351,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0510,1,EXPIRED_ACTIVE_EXCEPTION,HIGH,Exception end_date 2026-02-08 passed 66 days ago but status is still ACTIVE. Should have been revoked or renewed.
+EXC-0150,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0125,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0429,1,HIGH_RISK_LONG_EXCEPTION,MEDIUM,High-risk exception (admin_access) active for 126 days without review for 330 days (>90 day threshold).
+EXC-0466,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0186,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0228,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0292,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0248,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0291,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0250,1,CRITICAL_RISK_EXCEPTION,CRITICAL,High-sensitivity exception (admin_access) active for 370 days with 4 renewals. Last reviewed 157 days ago. Requires immediate re-evaluation.
+EXC-0444,1,EXPIRED_ACTIVE_EXCEPTION,CRITICAL,Exception end_date 2026-01-18 passed 87 days ago but status is still ACTIVE. Should have been revoked or renewed.
+EXC-0552,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0553,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0551,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0115,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0204,1,CRITICAL_RISK_EXCEPTION,CRITICAL,High-sensitivity exception (data_access_exception) active for 291 days with 3 renewals. Last reviewed 155 days ago. Requires immediate re-evaluation.
+EXC-0142,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0339,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0008,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0522,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0020,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0173,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0452,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0057,1,EXPIRED_ACTIVE_EXCEPTION,HIGH,Exception end_date 2025-12-03 passed 133 days ago but status is still ACTIVE. Should have been revoked or renewed.
+EXC-0302,1,CRITICAL_RISK_EXCEPTION,CRITICAL,High-sensitivity exception (admin_access) active for 337 days with 4 renewals. Last reviewed 143 days ago. Requires immediate re-evaluation.
+EXC-0337,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0451,1,EXPIRED_ACTIVE_EXCEPTION,CRITICAL,Exception end_date 2025-05-07 passed 343 days ago but status is still ACTIVE. Should have been revoked or renewed.
+EXC-0323,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0311,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0050,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0345,1,EXPIRED_ACTIVE_EXCEPTION,CRITICAL,Exception end_date 2025-12-23 passed 113 days ago but status is still ACTIVE. Should have been revoked or renewed.
+EXC-0026,1,EXPIRED_ACTIVE_EXCEPTION,CRITICAL,Exception end_date 2026-01-11 passed 94 days ago but status is still ACTIVE. Should have been revoked or renewed.
+EXC-0443,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0221,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0484,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0541,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0043,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0417,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0262,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0409,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0278,1,CRITICAL_RISK_EXCEPTION,CRITICAL,High-sensitivity exception (encryption_waiver) active for 368 days with 4 renewals. Last reviewed 136 days ago. Requires immediate re-evaluation.
+EXC-0570,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0382,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0412,1,EXPIRED_ACTIVE_EXCEPTION,CRITICAL,Exception end_date 2025-12-19 passed 117 days ago but status is still ACTIVE. Should have been revoked or renewed.
+EXC-0155,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0127,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0310,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0520,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0446,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0175,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0032,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0114,1,CRITICAL_RISK_EXCEPTION,CRITICAL,High-sensitivity exception (admin_access) active for 305 days with 5 renewals. Last reviewed 108 days ago. Requires immediate re-evaluation.
+EXC-0024,1,LONG_RUNNING_EXCEPTION,HIGH,Exception has been active for 349 days (>180 day threshold) with no renewal review. Should be re-evaluated or revoked.
+EXC-0174,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0558,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0067,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0058,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0322,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0223,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0018,1,EXPIRED_ACTIVE_EXCEPTION,HIGH,Exception end_date 2025-08-02 passed 256 days ago but status is still ACTIVE. Should have been revoked or renewed.
+EXC-0300,1,CRITICAL_RISK_EXCEPTION,CRITICAL,High-sensitivity exception (admin_access) active for 377 days with 5 renewals. Last reviewed 104 days ago. Requires immediate re-evaluation.
+EXC-0256,1,CRITICAL_RISK_EXCEPTION,CRITICAL,High-sensitivity exception (data_access_exception) active for 314 days with 6 renewals. Last reviewed 128 days ago. Requires immediate re-evaluation.
+EXC-0306,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0574,1,STALLED_REVIEW,MEDIUM,Exception has been in PENDING_REVIEW state for 60 days (>30 day threshold). Approver action required immediately.
+EXC-0191,1,EXPIRED_ACTIVE_EXCEPTION,HIGH,Exception end_date 2026-01-25 passed 80 days ago but status is still ACTIVE. Should have been revoked or renewed.
+EXC-0319,1,STALLED_REVIEW,MEDIUM,Exception has been in PENDING_REVIEW state for 46 days (>30 day threshold). Approver action required immediately.
+EXC-0528,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0272,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0095,1,LONG_RUNNING_EXCEPTION,HIGH,Exception has been active for 368 days (>180 day threshold) with no renewal review. Should be re-evaluated or revoked.
+EXC-0181,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0332,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0329,1,HIGH_RISK_LONG_EXCEPTION,MEDIUM,High-risk exception (firewall_rule_open) active for 144 days without review for 241 days (>90 day threshold).
+EXC-0312,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0006,1,CRITICAL_RISK_EXCEPTION,CRITICAL,High-sensitivity exception (admin_access) active for 324 days with 3 renewals. Last reviewed 140 days ago. Requires immediate re-evaluation.
+EXC-0046,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0399,1,LONG_RUNNING_EXCEPTION,HIGH,Exception has been active for 336 days (>180 day threshold) with no renewal review. Should be re-evaluated or revoked.
+EXC-0577,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0469,1,CRITICAL_RISK_EXCEPTION,CRITICAL,High-sensitivity exception (encryption_waiver) active for 298 days with 4 renewals. Last reviewed 137 days ago. Requires immediate re-evaluation.
+EXC-0017,1,CRITICAL_RISK_EXCEPTION,CRITICAL,High-sensitivity exception (encryption_waiver) active for 290 days with 3 renewals. Last reviewed 157 days ago. Requires immediate re-evaluation.
+EXC-0049,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0580,1,EXPIRED_ACTIVE_EXCEPTION,CRITICAL,Exception end_date 2025-08-10 passed 248 days ago but status is still ACTIVE. Should have been revoked or renewed.
+EXC-0488,1,HIGH_RISK_LONG_EXCEPTION,MEDIUM,High-risk exception (firewall_rule_open) active for 127 days without review for 354 days (>90 day threshold).
+EXC-0004,1,EXPIRED_ACTIVE_EXCEPTION,CRITICAL,Exception end_date 2025-11-25 passed 141 days ago but status is still ACTIVE. Should have been revoked or renewed.
+EXC-0487,1,LONG_RUNNING_EXCEPTION,HIGH,Exception has been active for 343 days (>180 day threshold) with no renewal review. Should be re-evaluated or revoked.
+EXC-0439,1,LONG_RUNNING_EXCEPTION,HIGH,Exception has been active for 322 days (>180 day threshold) with no renewal review. Should be re-evaluated or revoked.
+EXC-0363,1,LONG_RUNNING_EXCEPTION,HIGH,Exception has been active for 330 days (>180 day threshold) with no renewal review. Should be re-evaluated or revoked.
+EXC-0434,1,EXPIRED_ACTIVE_EXCEPTION,CRITICAL,Exception end_date 2025-05-30 passed 320 days ago but status is still ACTIVE. Should have been revoked or renewed.
+EXC-0303,1,EXPIRED_ACTIVE_EXCEPTION,HIGH,Exception end_date 2025-05-20 passed 330 days ago but status is still ACTIVE. Should have been revoked or renewed.
+EXC-0226,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0027,1,STALLED_REVIEW,MEDIUM,Exception has been in PENDING_REVIEW state for 34 days (>30 day threshold). Approver action required immediately.
+EXC-0425,1,EXPIRED_ACTIVE_EXCEPTION,CRITICAL,Exception end_date 2025-09-21 passed 206 days ago but status is still ACTIVE. Should have been revoked or renewed.
+EXC-0264,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0051,1,CRITICAL_RISK_EXCEPTION,CRITICAL,High-sensitivity exception (data_access_exception) active for 320 days with 4 renewals. Last reviewed 100 days ago. Requires immediate re-evaluation.
+EXC-0230,1,HIGH_RISK_LONG_EXCEPTION,MEDIUM,High-risk exception (firewall_rule_open) active for 135 days without review for 314 days (>90 day threshold).
+EXC-0038,1,LONG_RUNNING_EXCEPTION,HIGH,Exception has been active for 344 days (>180 day threshold) with no renewal review. Should be re-evaluated or revoked.
+EXC-0158,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0238,1,EXPIRED_ACTIVE_EXCEPTION,HIGH,Exception end_date 2025-05-23 passed 327 days ago but status is still ACTIVE. Should have been revoked or renewed.
+EXC-0575,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0176,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0515,1,CRITICAL_RISK_EXCEPTION,CRITICAL,High-sensitivity exception (encryption_waiver) active for 307 days with 4 renewals. Last reviewed 167 days ago. Requires immediate re-evaluation.
+EXC-0358,1,LONG_RUNNING_EXCEPTION,HIGH,Exception has been active for 348 days (>180 day threshold) with no renewal review. Should be re-evaluated or revoked.
+EXC-0195,1,EXPIRED_ACTIVE_EXCEPTION,CRITICAL,Exception end_date 2025-11-20 passed 146 days ago but status is still ACTIVE. Should have been revoked or renewed.
+EXC-0504,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0579,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0512,1,STALLED_REVIEW,MEDIUM,Exception has been in PENDING_REVIEW state for 90 days (>30 day threshold). Approver action required immediately.
+EXC-0068,1,EXPIRED_ACTIVE_EXCEPTION,HIGH,Exception end_date 2025-05-03 passed 347 days ago but status is still ACTIVE. Should have been revoked or renewed.
+EXC-0320,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0169,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0368,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0163,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0194,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0153,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0502,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0347,1,STALLED_REVIEW,MEDIUM,Exception has been in PENDING_REVIEW state for 66 days (>30 day threshold). Approver action required immediately.
+EXC-0486,1,STALLED_REVIEW,MEDIUM,Exception has been in PENDING_REVIEW state for 66 days (>30 day threshold). Approver action required immediately.
+EXC-0334,1,HIGH_RISK_LONG_EXCEPTION,MEDIUM,High-risk exception (admin_access) active for 116 days without review for 303 days (>90 day threshold).
+EXC-0104,1,EXPIRED_ACTIVE_EXCEPTION,CRITICAL,Exception end_date 2025-06-22 passed 297 days ago but status is still ACTIVE. Should have been revoked or renewed.
+EXC-0391,1,HIGH_RISK_LONG_EXCEPTION,MEDIUM,High-risk exception (data_access_exception) active for 141 days without review for 177 days (>90 day threshold).
+EXC-0075,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0423,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0578,1,CRITICAL_RISK_EXCEPTION,CRITICAL,High-sensitivity exception (encryption_waiver) active for 358 days with 3 renewals. Last reviewed 175 days ago. Requires immediate re-evaluation.
+EXC-0120,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0397,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0410,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0482,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0208,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0335,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0353,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0342,1,STALLED_REVIEW,MEDIUM,Exception has been in PENDING_REVIEW state for 55 days (>30 day threshold). Approver action required immediately.
+EXC-0405,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0009,1,CRITICAL_RISK_EXCEPTION,CRITICAL,High-sensitivity exception (admin_access) active for 373 days with 4 renewals. Last reviewed 174 days ago. Requires immediate re-evaluation.
+EXC-0378,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0037,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0140,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0254,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0304,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0543,1,CRITICAL_RISK_EXCEPTION,CRITICAL,High-sensitivity exception (data_access_exception) active for 308 days with 3 renewals. Last reviewed 117 days ago. Requires immediate re-evaluation.
+EXC-0060,1,EXPIRED_ACTIVE_EXCEPTION,HIGH,Exception end_date 2026-02-20 passed 54 days ago but status is still ACTIVE. Should have been revoked or renewed.
+EXC-0112,1,STALLED_REVIEW,MEDIUM,Exception has been in PENDING_REVIEW state for 36 days (>30 day threshold). Approver action required immediately.
+EXC-0364,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0355,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0263,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0526,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0298,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0151,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0267,1,STALLED_REVIEW,MEDIUM,Exception has been in PENDING_REVIEW state for 45 days (>30 day threshold). Approver action required immediately.
+EXC-0519,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0531,1,EXPIRED_ACTIVE_EXCEPTION,CRITICAL,Exception end_date 2025-09-26 passed 201 days ago but status is still ACTIVE. Should have been revoked or renewed.
+EXC-0039,1,CRITICAL_RISK_EXCEPTION,CRITICAL,High-sensitivity exception (admin_access) active for 340 days with 3 renewals. Last reviewed 161 days ago. Requires immediate re-evaluation.
+EXC-0432,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0308,1,HIGH_RISK_LONG_EXCEPTION,MEDIUM,High-risk exception (admin_access) active for 112 days without review for 103 days (>90 day threshold).
+EXC-0199,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0356,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0147,1,STALLED_REVIEW,MEDIUM,Exception has been in PENDING_REVIEW state for 81 days (>30 day threshold). Approver action required immediately.
+EXC-0471,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0533,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0148,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0421,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0349,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0326,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0514,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0124,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0503,1,STALLED_REVIEW,MEDIUM,Exception has been in PENDING_REVIEW state for 75 days (>30 day threshold). Approver action required immediately.
+EXC-0097,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0144,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0240,1,STALLED_REVIEW,MEDIUM,Exception has been in PENDING_REVIEW state for 83 days (>30 day threshold). Approver action required immediately.
+EXC-0426,1,LONG_RUNNING_EXCEPTION,HIGH,Exception has been active for 374 days (>180 day threshold) with no renewal review. Should be re-evaluated or revoked.
+EXC-0098,1,HIGH_RISK_LONG_EXCEPTION,MEDIUM,High-risk exception (encryption_waiver) active for 174 days without review for 219 days (>90 day threshold).
+EXC-0325,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0280,1,STALLED_REVIEW,MEDIUM,Exception has been in PENDING_REVIEW state for 54 days (>30 day threshold). Approver action required immediately.
+EXC-0294,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0478,1,HIGH_RISK_LONG_EXCEPTION,MEDIUM,High-risk exception (firewall_rule_open) active for 169 days without review for 296 days (>90 day threshold).
+EXC-0123,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0184,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0203,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0324,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0247,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0513,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0458,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0479,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0500,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0530,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0389,1,HIGH_RISK_LONG_EXCEPTION,MEDIUM,High-risk exception (admin_access) active for 124 days without review for 257 days (>90 day threshold).
+EXC-0126,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0582,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0224,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0343,1,LONG_RUNNING_EXCEPTION,HIGH,Exception has been active for 373 days (>180 day threshold) with no renewal review. Should be re-evaluated or revoked.
+EXC-0054,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0220,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0130,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0544,1,STALLED_REVIEW,MEDIUM,Exception has been in PENDING_REVIEW state for 65 days (>30 day threshold). Approver action required immediately.
+EXC-0394,1,STALLED_REVIEW,MEDIUM,Exception has been in PENDING_REVIEW state for 40 days (>30 day threshold). Approver action required immediately.
+EXC-0448,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0546,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0396,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0567,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0403,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0387,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0581,1,STALLED_REVIEW,MEDIUM,Exception has been in PENDING_REVIEW state for 42 days (>30 day threshold). Approver action required immediately.
+EXC-0295,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0501,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0483,1,HIGH_RISK_LONG_EXCEPTION,MEDIUM,High-risk exception (admin_access) active for 159 days without review for 258 days (>90 day threshold).
+EXC-0416,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0113,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0180,1,LONG_RUNNING_EXCEPTION,HIGH,Exception has been active for 321 days (>180 day threshold) with no renewal review. Should be re-evaluated or revoked.
+EXC-0422,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0468,1,HIGH_RISK_LONG_EXCEPTION,MEDIUM,High-risk exception (firewall_rule_open) active for 113 days without review for 106 days (>90 day threshold).
+EXC-0450,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0374,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0315,1,HIGH_RISK_LONG_EXCEPTION,MEDIUM,High-risk exception (encryption_waiver) active for 125 days without review for 136 days (>90 day threshold).
+EXC-0152,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0583,1,STALLED_REVIEW,MEDIUM,Exception has been in PENDING_REVIEW state for 79 days (>30 day threshold). Approver action required immediately.
+EXC-0234,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0307,1,LONG_RUNNING_EXCEPTION,HIGH,Exception has been active for 331 days (>180 day threshold) with no renewal review. Should be re-evaluated or revoked.
+EXC-0550,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0165,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0318,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0137,1,EXPIRED_ACTIVE_EXCEPTION,CRITICAL,Exception end_date 2025-06-06 passed 313 days ago but status is still ACTIVE. Should have been revoked or renewed.
+EXC-0411,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0198,1,EXPIRED_ACTIVE_EXCEPTION,HIGH,Exception end_date 2025-08-08 passed 250 days ago but status is still ACTIVE. Should have been revoked or renewed.
+EXC-0569,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0259,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0233,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0116,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0121,1,EXPIRED_ACTIVE_EXCEPTION,HIGH,Exception end_date 2025-04-30 passed 350 days ago but status is still ACTIVE. Should have been revoked or renewed.
+EXC-0489,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0377,1,HIGH_RISK_LONG_EXCEPTION,MEDIUM,High-risk exception (admin_access) active for 116 days without review for 248 days (>90 day threshold).
+EXC-0385,1,LONG_RUNNING_EXCEPTION,HIGH,Exception has been active for 321 days (>180 day threshold) with no renewal review. Should be re-evaluated or revoked.
+EXC-0225,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0568,1,STALLED_REVIEW,MEDIUM,Exception has been in PENDING_REVIEW state for 55 days (>30 day threshold). Approver action required immediately.
+EXC-0457,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0348,1,EXPIRED_ACTIVE_EXCEPTION,CRITICAL,Exception end_date 2026-03-10 passed 36 days ago but status is still ACTIVE. Should have been revoked or renewed.
+EXC-0128,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0591,1,EXPIRED_ACTIVE_EXCEPTION,CRITICAL,Exception end_date 2025-07-04 passed 285 days ago but status is still ACTIVE. Should have been revoked or renewed.
+EXC-0286,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0554,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0044,1,EXPIRED_ACTIVE_EXCEPTION,CRITICAL,Exception end_date 2025-10-13 passed 184 days ago but status is still ACTIVE. Should have been revoked or renewed.
+EXC-0108,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0565,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0445,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0134,1,EXPIRED_ACTIVE_EXCEPTION,CRITICAL,Exception end_date 2026-01-14 passed 91 days ago but status is still ACTIVE. Should have been revoked or renewed.
+EXC-0496,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0045,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0170,1,CRITICAL_RISK_EXCEPTION,CRITICAL,High-sensitivity exception (data_access_exception) active for 358 days with 6 renewals. Last reviewed 105 days ago. Requires immediate re-evaluation.
+EXC-0066,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0284,1,CRITICAL_RISK_EXCEPTION,CRITICAL,High-sensitivity exception (data_access_exception) active for 348 days with 5 renewals. Last reviewed 154 days ago. Requires immediate re-evaluation.
+EXC-0086,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0243,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0187,1,STALLED_REVIEW,MEDIUM,Exception has been in PENDING_REVIEW state for 89 days (>30 day threshold). Approver action required immediately.
+EXC-0327,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0160,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0013,1,HIGH_RISK_LONG_EXCEPTION,MEDIUM,High-risk exception (data_access_exception) active for 120 days without review for 120 days (>90 day threshold).
+EXC-0036,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0029,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0171,1,EXPIRED_ACTIVE_EXCEPTION,CRITICAL,Exception end_date 2025-04-29 passed 351 days ago but status is still ACTIVE. Should have been revoked or renewed.
+EXC-0143,1,LONG_RUNNING_EXCEPTION,HIGH,Exception has been active for 371 days (>180 day threshold) with no renewal review. Should be re-evaluated or revoked.
+EXC-0237,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0464,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0497,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0222,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0545,1,STALLED_REVIEW,MEDIUM,Exception has been in PENDING_REVIEW state for 85 days (>30 day threshold). Approver action required immediately.
+EXC-0096,1,CRITICAL_RISK_EXCEPTION,CRITICAL,High-sensitivity exception (encryption_waiver) active for 330 days with 5 renewals. Last reviewed 177 days ago. Requires immediate re-evaluation.
+EXC-0052,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0241,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0508,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0352,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0517,1,LONG_RUNNING_EXCEPTION,HIGH,Exception has been active for 377 days (>180 day threshold) with no renewal review. Should be re-evaluated or revoked.
+EXC-0179,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0461,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0527,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0042,1,CRITICAL_RISK_EXCEPTION,CRITICAL,High-sensitivity exception (admin_access) active for 341 days with 6 renewals. Last reviewed 110 days ago. Requires immediate re-evaluation.
+EXC-0555,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0523,1,EXPIRED_ACTIVE_EXCEPTION,CRITICAL,Exception end_date 2025-07-02 passed 287 days ago but status is still ACTIVE. Should have been revoked or renewed.
+EXC-0207,1,HIGH_RISK_LONG_EXCEPTION,MEDIUM,High-risk exception (encryption_waiver) active for 125 days without review for 331 days (>90 day threshold).
+EXC-0393,1,LONG_RUNNING_EXCEPTION,HIGH,Exception has been active for 343 days (>180 day threshold) with no renewal review. Should be re-evaluated or revoked.
+EXC-0283,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0359,1,EXPIRED_ACTIVE_EXCEPTION,HIGH,Exception end_date 2025-07-24 passed 265 days ago but status is still ACTIVE. Should have been revoked or renewed.
+EXC-0398,1,HIGH_RISK_LONG_EXCEPTION,MEDIUM,High-risk exception (data_access_exception) active for 112 days without review for 155 days (>90 day threshold).
+EXC-0255,1,HIGH_RISK_LONG_EXCEPTION,MEDIUM,High-risk exception (encryption_waiver) active for 173 days without review for 235 days (>90 day threshold).
+EXC-0218,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0005,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0257,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0564,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0534,1,STALLED_REVIEW,MEDIUM,Exception has been in PENDING_REVIEW state for 39 days (>30 day threshold). Approver action required immediately.
+EXC-0431,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0101,1,HIGH_RISK_LONG_EXCEPTION,MEDIUM,High-risk exception (admin_access) active for 167 days without review for 310 days (>90 day threshold).
+EXC-0227,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0449,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0548,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0572,1,STALLED_REVIEW,MEDIUM,Exception has been in PENDING_REVIEW state for 69 days (>30 day threshold). Approver action required immediately.
+EXC-0214,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0360,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0172,1,LONG_RUNNING_EXCEPTION,HIGH,Exception has been active for 378 days (>180 day threshold) with no renewal review. Should be re-evaluated or revoked.
+EXC-0099,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0293,1,EXPIRED_ACTIVE_EXCEPTION,HIGH,Exception end_date 2025-06-12 passed 307 days ago but status is still ACTIVE. Should have been revoked or renewed.
+EXC-0216,1,HIGH_RISK_LONG_EXCEPTION,MEDIUM,High-risk exception (data_access_exception) active for 141 days without review for 235 days (>90 day threshold).
+EXC-0062,1,HIGH_RISK_LONG_EXCEPTION,MEDIUM,High-risk exception (firewall_rule_open) active for 129 days without review for 125 days (>90 day threshold).
+EXC-0407,1,STALLED_REVIEW,MEDIUM,Exception has been in PENDING_REVIEW state for 42 days (>30 day threshold). Approver action required immediately.
+EXC-0048,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0033,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0418,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0268,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0328,1,STALLED_REVIEW,MEDIUM,Exception has been in PENDING_REVIEW state for 82 days (>30 day threshold). Approver action required immediately.
+EXC-0201,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0135,1,CRITICAL_RISK_EXCEPTION,CRITICAL,High-sensitivity exception (data_access_exception) active for 316 days with 5 renewals. Last reviewed 173 days ago. Requires immediate re-evaluation.
+EXC-0028,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0525,1,STALLED_REVIEW,MEDIUM,Exception has been in PENDING_REVIEW state for 54 days (>30 day threshold). Approver action required immediately.
+EXC-0506,1,EXPIRED_ACTIVE_EXCEPTION,HIGH,Exception end_date 2026-03-30 passed 16 days ago but status is still ACTIVE. Should have been revoked or renewed.
+EXC-0231,1,LONG_RUNNING_EXCEPTION,HIGH,Exception has been active for 371 days (>180 day threshold) with no renewal review. Should be re-evaluated or revoked.
+EXC-0490,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0261,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0379,1,CRITICAL_RISK_EXCEPTION,CRITICAL,High-sensitivity exception (encryption_waiver) active for 325 days with 5 renewals. Last reviewed 107 days ago. Requires immediate re-evaluation.
+EXC-0289,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0419,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0392,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0499,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0139,1,LONG_RUNNING_EXCEPTION,HIGH,Exception has been active for 347 days (>180 day threshold) with no renewal review. Should be re-evaluated or revoked.
+EXC-0063,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0472,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0129,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0584,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0521,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0065,1,LONG_RUNNING_EXCEPTION,HIGH,Exception has been active for 342 days (>180 day threshold) with no renewal review. Should be re-evaluated or revoked.
+EXC-0015,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0157,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0041,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0493,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0380,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0188,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0217,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0053,1,EXPIRED_ACTIVE_EXCEPTION,HIGH,Exception end_date 2026-03-04 passed 42 days ago but status is still ACTIVE. Should have been revoked or renewed.
+EXC-0338,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0296,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0252,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0462,1,HIGH_RISK_LONG_EXCEPTION,MEDIUM,High-risk exception (encryption_waiver) active for 127 days without review for 234 days (>90 day threshold).
+EXC-0456,1,CRITICAL_RISK_EXCEPTION,CRITICAL,High-sensitivity exception (admin_access) active for 312 days with 3 renewals. Last reviewed 95 days ago. Requires immediate re-evaluation.
+EXC-0598,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0270,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0202,1,HIGH_RISK_LONG_EXCEPTION,MEDIUM,High-risk exception (admin_access) active for 101 days without review for 99 days (>90 day threshold).
+EXC-0162,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0402,1,LONG_RUNNING_EXCEPTION,HIGH,Exception has been active for 338 days (>180 day threshold) with no renewal review. Should be re-evaluated or revoked.
+EXC-0477,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0106,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0390,1,CRITICAL_RISK_EXCEPTION,CRITICAL,High-sensitivity exception (admin_access) active for 371 days with 3 renewals. Last reviewed 180 days ago. Requires immediate re-evaluation.
+EXC-0002,1,STALLED_REVIEW,MEDIUM,Exception has been in PENDING_REVIEW state for 35 days (>30 day threshold). Approver action required immediately.
+EXC-0559,1,HIGH_RISK_LONG_EXCEPTION,MEDIUM,High-risk exception (encryption_waiver) active for 142 days without review for 322 days (>90 day threshold).
+EXC-0081,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0206,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0035,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0509,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0428,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0455,1,CRITICAL_RISK_EXCEPTION,CRITICAL,High-sensitivity exception (admin_access) active for 346 days with 4 renewals. Last reviewed 101 days ago. Requires immediate re-evaluation.
+EXC-0367,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0092,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0340,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0346,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0242,1,EXPIRED_ACTIVE_EXCEPTION,CRITICAL,Exception end_date 2025-05-01 passed 349 days ago but status is still ACTIVE. Should have been revoked or renewed.
+EXC-0014,1,LONG_RUNNING_EXCEPTION,HIGH,Exception has been active for 368 days (>180 day threshold) with no renewal review. Should be re-evaluated or revoked.
+EXC-0316,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0388,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0274,1,CRITICAL_RISK_EXCEPTION,CRITICAL,High-sensitivity exception (encryption_waiver) active for 304 days with 3 renewals. Last reviewed 146 days ago. Requires immediate re-evaluation.
+EXC-0167,1,CRITICAL_RISK_EXCEPTION,CRITICAL,High-sensitivity exception (admin_access) active for 332 days with 4 renewals. Last reviewed 119 days ago. Requires immediate re-evaluation.
+EXC-0595,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0485,1,LONG_RUNNING_EXCEPTION,HIGH,Exception has been active for 329 days (>180 day threshold) with no renewal review. Should be re-evaluated or revoked.
+EXC-0586,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0505,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0244,1,STALLED_REVIEW,MEDIUM,Exception has been in PENDING_REVIEW state for 90 days (>30 day threshold). Approver action required immediately.
+EXC-0563,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0190,1,LONG_RUNNING_EXCEPTION,HIGH,Exception has been active for 359 days (>180 day threshold) with no renewal review. Should be re-evaluated or revoked.
+EXC-0476,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0511,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0059,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0475,1,LONG_RUNNING_EXCEPTION,HIGH,Exception has been active for 368 days (>180 day threshold) with no renewal review. Should be re-evaluated or revoked.
+EXC-0561,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0253,1,LONG_RUNNING_EXCEPTION,HIGH,Exception has been active for 379 days (>180 day threshold) with no renewal review. Should be re-evaluated or revoked.
+EXC-0022,1,EXPIRED_ACTIVE_EXCEPTION,CRITICAL,Exception end_date 2025-07-26 passed 263 days ago but status is still ACTIVE. Should have been revoked or renewed.
+EXC-0314,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0460,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0161,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0277,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0192,1,STALLED_REVIEW,MEDIUM,Exception has been in PENDING_REVIEW state for 74 days (>30 day threshold). Approver action required immediately.
+EXC-0386,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0414,1,HIGH_RISK_LONG_EXCEPTION,MEDIUM,High-risk exception (encryption_waiver) active for 167 days without review for 160 days (>90 day threshold).
+EXC-0492,1,CRITICAL_RISK_EXCEPTION,CRITICAL,High-sensitivity exception (data_access_exception) active for 375 days with 6 renewals. Last reviewed 101 days ago. Requires immediate re-evaluation.
+EXC-0344,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0309,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0131,1,HIGH_RISK_LONG_EXCEPTION,MEDIUM,High-risk exception (encryption_waiver) active for 107 days without review for 278 days (>90 day threshold).
+EXC-0100,1,LONG_RUNNING_EXCEPTION,HIGH,Exception has been active for 348 days (>180 day threshold) with no renewal review. Should be re-evaluated or revoked.
+EXC-0373,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0088,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0459,1,HIGH_RISK_LONG_EXCEPTION,MEDIUM,High-risk exception (encryption_waiver) active for 91 days without review for 369 days (>90 day threshold).
+EXC-0331,1,CRITICAL_RISK_EXCEPTION,CRITICAL,High-sensitivity exception (admin_access) active for 308 days with 4 renewals. Last reviewed 178 days ago. Requires immediate re-evaluation.
+EXC-0215,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0467,1,EXPIRED_ACTIVE_EXCEPTION,CRITICAL,Exception end_date 2025-10-13 passed 184 days ago but status is still ACTIVE. Should have been revoked or renewed.
+EXC-0122,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0021,1,STALLED_REVIEW,MEDIUM,Exception has been in PENDING_REVIEW state for 77 days (>30 day threshold). Approver action required immediately.
+EXC-0072,1,HIGH_RISK_LONG_EXCEPTION,MEDIUM,High-risk exception (firewall_rule_open) active for 103 days without review for 149 days (>90 day threshold).
+EXC-0107,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0271,1,HIGH_RISK_LONG_EXCEPTION,MEDIUM,High-risk exception (admin_access) active for 120 days without review for 357 days (>90 day threshold).
+EXC-0436,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
+EXC-0103,0,COMPLIANT,NONE,No anomaly detected. Exception within policy parameters.
